@@ -55,9 +55,8 @@ cd Mood-Mentor
 # Build and start PostgreSQL, FastAPI, and Streamlit
 docker compose up --build
 ```
-- **Streamlit Interactive UI:** [http://localhost:8501](http://localhost:8501)
-- **FastAPI OpenAPI Swagger:** [http://localhost:8000/docs](http://localhost:8000/docs)
-- **FastAPI ReDoc:** [http://localhost:8000/redoc](http://localhost:8000/redoc)
+- **Streamlit Interactive UI:**https://mood-mentor-ai.streamlit.app/
+- 
 
 ---
 
