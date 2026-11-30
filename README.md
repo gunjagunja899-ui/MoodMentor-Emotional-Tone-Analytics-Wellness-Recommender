@@ -1,5 +1,5 @@
 # 🌿 MoodMentor: Emotional-Tone Analytics & Wellness Recommender
-
+https://mood-mentor-ai.streamlit.app/
 [![Tests](https://img.shields.io/badge/pytest-31%20passed%20(100%25)-success)](file:///./tests)
 [![Security Scan](https://img.shields.io/badge/bandit-0%20High%20%2F%200%20Medium-success)](file:///./app)
 [![Latency SLA](https://img.shields.io/badge/p95%20latency-51.99%20ms%20(%3C500ms%20SLA)-blue)](file:///./reports/latency_benchmark.md)
